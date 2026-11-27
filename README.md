@@ -54,7 +54,7 @@ Each project below is a subproject/codebase within this monorepo that is compile
 
 Architecture as Code was developed as part of the [DevOps Automation Special Interest Group](https://devops.finos.org/) before graduating as a top level project in it's own right. Our community Zoom meetups
 take place on the fourth Tuesday of every month,
-see [here](https://github.com/finos/architecture-as-code/issues?q=label%3Ameeting) for
+see [here](https://github.com/finos/architecture-as-code/issues?q=label%3Aoffice-hours) for
 upcoming and previous meetings. For active contributors we have Office Hours every Thursday, see the [FINOS Event Calendar](http://calendar.finos.org) for meeting details.
 
 Have an idea or feedback? [Raise an issue](https://github.com/finos/architecture-as-code/issues/new/choose) in this
